@@ -1,0 +1,6 @@
+{
+  "name": "Aphelion",
+  "description": "An interactive orbital gravity simulator where you click-drag to fling planets, watch stable multi-body choreography, trigger gravitational slingshots, and observe momentum-conserving collisions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
